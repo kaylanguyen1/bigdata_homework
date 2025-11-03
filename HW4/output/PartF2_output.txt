@@ -1,0 +1,96 @@
+Abu Dhabi is the capital of United Arab Emirates and its average temperature is 82.85980285961872
+Addis Ababa is the capital of Ethiopia and its average temperature is 62.95038499230032
+Algiers is the capital of Algeria and its average temperature is 64.37253818654507
+Amman is the capital of Jordan and its average temperature is 64.72552523283531
+Amsterdam is the capital of The Netherlands and its average temperature is 51.30470983109561
+Ankara is the capital of Turkey and its average temperature is 51.39081853616294
+Antananarivo is the capital of Madagascar and its average temperature is 65.45140391128601
+Athens is the capital of Greece and its average temperature is 65.2547559055116
+Bangkok is the capital of Thailand and its average temperature is 83.91882699982649
+Bangui is the capital of Central African Republic and its average temperature is 78.82184718529616
+Banjul is the capital of Gambia and its average temperature is 79.01938748685622
+Beijing is the capital of China and its average temperature is 55.202587420158
+Beirut is the capital of Lebanon and its average temperature is 70.31200086805568
+Belfast is the capital of United Kingdom and its average temperature is 50.6333731667571
+Bern is the capital of Switzerland and its average temperature is 49.835405815972415
+Bishkek is the capital of Kyrgyzstan and its average temperature is 53.47416841844964
+Bissau is the capital of Guinea-Bissau and its average temperature is 82.33553368075677
+Bratislava is the capital of Slovakia and its average temperature is 51.96782542776701
+Bridgetown is the capital of Barbados and its average temperature is 81.0710863576477
+Brussels is the capital of Belgium and its average temperature is 51.5118640398354
+Bucharest is the capital of Romania and its average temperature is 52.83972068853537
+Budapest is the capital of Hungary and its average temperature is 51.57030421132389
+Buenos Aires is the capital of Argentina and its average temperature is 62.91649875419788
+Bujumbura is the capital of Burundi and its average temperature is 73.68981900452471
+Cairo is the capital of Egypt and its average temperature is 72.67604855315933
+Canberra is the capital of Australia and its average temperature is 56.4014755343388
+Caracas is the capital of Venezuela and its average temperature is 81.12558929941896
+Conakry is the capital of Guinea and its average temperature is 81.58525085369075
+Copenhagen is the capital of Denmark and its average temperature is 47.40284693656621
+Dakar is the capital of Senegal and its average temperature is 76.33087262872628
+Damascus is the capital of Syria and its average temperature is 63.77238870792596
+Dhaka is the capital of Bangladesh and its average temperature is 78.72032520325234
+Doha is the capital of Qatar and its average temperature is 82.96221692491069
+Dublin is the capital of Ireland and its average temperature is 49.531644473313804
+Freetown is the capital of Sierra Leone and its average temperature is 81.71703655352484
+Georgetown is the capital of Guyana and its average temperature is 83.34588014981283
+Guatemala City is the capital of Guatemala and its average temperature is 66.8639035591273
+Hamilton is the capital of Bermuda and its average temperature is 71.59983807124873
+Hanoi is the capital of Vietnam and its average temperature is 75.41495124593709
+Havana is the capital of Cuba and its average temperature is 75.84939520562996
+Helsinki is the capital of Finland and its average temperature is 42.672104351591095
+Islamabad is the capital of Pakistan and its average temperature is 71.49295790416487
+Jakarta is the capital of Indonesia and its average temperature is 83.36622922134751
+Kampala is the capital of Uganda and its average temperature is 72.58953292793392
+Kuala Lumpur is the capital of Malaysia and its average temperature is 82.29881253435903
+La Paz is the capital of Bolivia and its average temperature is 45.50655826558265
+Libreville is the capital of Gabon and its average temperature is 79.87851362133846
+Lilongwe is the capital of Malawi and its average temperature is 70.03199545626656
+Lima is the capital of Peru and its average temperature is 67.09075729687069
+Lisbon is the capital of Portugal and its average temperature is 62.625254825417265
+London is the capital of United Kingdom and its average temperature is 52.8404460322614
+Lusaka is the capital of Zambia and its average temperature is 70.08715898400767
+Madrid is the capital of Spain and its average temperature is 58.91773111062988
+Managua is the capital of Nicaragua and its average temperature is 81.78517797871159
+Manama is the capital of Bahrain and its average temperature is 81.21907752273744
+Manila is the capital of Philippines and its average temperature is 82.36449479618376
+Maputo is the capital of Mozambique and its average temperature is 74.74497458410396
+Mexico City is the capital of Mexico and its average temperature is 62.661180931744305
+Minsk is the capital of Belarus and its average temperature is 45.39047039291643
+Moscow is the capital of Russia and its average temperature is 42.39905793178134
+Muscat is the capital of Oman and its average temperature is 82.96607022282267
+Nairobi is the capital of Kenya and its average temperature is 67.490946774996
+Nassau is the capital of Bahamas and its average temperature is 78.56622639449847
+Nicosia is the capital of Cyprus and its average temperature is 67.97264196342637
+Nouakchott is the capital of Mauritania and its average temperature is 78.11336918000707
+Oslo is the capital of Norway and its average temperature is 41.7993530884807
+Ottawa is the capital of Canada and its average temperature is 44.22525751375754
+Panama City is the capital of Panama and its average temperature is 81.0164382071365
+Paramaribo is the capital of Suriname and its average temperature is 79.6945913936042
+Paris is the capital of France and its average temperature is 53.93095807082339
+Prague is the capital of Czech Republic and its average temperature is 48.079449978345544
+Pyongyang is the capital of North Korea and its average temperature is 51.873763964163494
+Quito is the capital of Equador and its average temperature is 57.363936912344414
+Rabat is the capital of Morocco and its average temperature is 63.38186152345862
+Riga is the capital of Latvia and its average temperature is 45.36726896701871
+Riyadh is the capital of Saudi Arabia and its average temperature is 79.34457805221518
+Rome is the capital of Italy and its average temperature is 60.72471581682377
+Santo Domingo is the capital of Dominican Republic and its average temperature is 79.72183719017981
+Seoul is the capital of South Korea and its average temperature is 53.40429932856834
+Singapore is the capital of Singapore and its average temperature is 82.24119748809011
+Skopje is the capital of Macedonia and its average temperature is 54.73791345841007
+Sofia is the capital of Bulgaria and its average temperature is 51.6243039116221
+Stockholm is the capital of Sweden and its average temperature is 45.60851294270562
+Taipei is the capital of Taiwan and its average temperature is 73.88646641542871
+Tashkent is the capital of Uzbekistan and its average temperature is 60.52799476325585
+Tbilisi is the capital of Georgia and its average temperature is 56.34484272128731
+Tegucigalpa is the capital of Honduras and its average temperature is 71.66292468389156
+Tirana is the capital of Albania and its average temperature is 61.135237970711394
+Tokyo is the capital of Japan and its average temperature is 61.566027931146316
+Tunis is the capital of Tunisia and its average temperature is 67.08807409012111
+Vienna is the capital of Austria and its average temperature is 51.46943722943731
+Vientiane is the capital of Laos and its average temperature is 81.05564603691633
+Warsaw is the capital of Poland and its average temperature is 48.25283672585513
+Washington DC is the capital of US and its average temperature is 58.54410206508805
+Windhoek is the capital of Namibia and its average temperature is 69.32590835454769
+Zagreb is the capital of Croatia and its average temperature is 54.41298082378286
